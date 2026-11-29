@@ -1,0 +1,11 @@
+Para el avance 5 se tenia que tener el uso de ciclos, si se puede quisiera otra revisión a ese avance,
+ya que si hago uso de ciclos con esta parte:
+
+def debe_ser_mayor_a_cero (numeros):
+    valor = float(input(numeros))
+    while valor <= 0:
+        print("El numero debe ser mayor a cero.")
+        valor = float(input(numeros))
+    return valor
+
+Ya que con esta función el programa continua pidiendo al usuario un numero hasta que sea valido.
